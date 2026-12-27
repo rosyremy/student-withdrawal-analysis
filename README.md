@@ -74,3 +74,5 @@ Almost a third of enrolments (**31.2%**) ended in withdrawal. This project asks:
 - The findings show associations and do not prove cause.
 - 93 withdrawals have no unregistration date, and 9 "Fail" records have one.
 - Dates are days from the course start, not calendar dates.
+
+📖 [Read the article on Medium](https://medium.com/@rosyremy2/why-do-students-withdraw-what-32-593-enrollment-records-show-7e931db5aac8)
