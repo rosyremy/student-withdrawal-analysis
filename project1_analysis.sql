@@ -29,7 +29,7 @@ ORDER BY withdrawal_rate DESC;
 
 
 
--- upate table
+-- update table
 UPDATE studentregistration
 SET unreg_period =
     CASE
